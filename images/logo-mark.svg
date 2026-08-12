@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-label="G Waosia Mark">
+  <defs>
+    <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066B1"/>
+      <stop offset="100%" stop-color="#00C8FF"/>
+    </linearGradient>
+  </defs>
+  <circle cx="40" cy="40" r="38" fill="url(#markGrad)"/>
+  <path d="M16 22 L26 6 L32 22 Z" fill="url(#markGrad)"/>
+  <path d="M64 22 L54 6 L48 22 Z" fill="url(#markGrad)"/>
+  <path d="M20 20 L26 12 L28 20 Z" fill="#FFA94D"/>
+  <path d="M60 20 L54 12 L52 20 Z" fill="#FFA94D"/>
+  <ellipse cx="40" cy="46" rx="30" ry="26" fill="#FFF8E7"/>
+  <circle cx="28" cy="40" r="4.5" fill="#1A1A2E"/>
+  <circle cx="52" cy="40" r="4.5" fill="#1A1A2E"/>
+  <circle cx="29" cy="38.5" r="1.4" fill="#FFF"/>
+  <circle cx="53" cy="38.5" r="1.4" fill="#FFF"/>
+  <circle cx="18" cy="50" r="4" fill="#FF6B9D" opacity="0.55"/>
+  <circle cx="62" cy="50" r="4" fill="#FF6B9D" opacity="0.55"/>
+  <path d="M40 48 L36 52 L44 52 Z" fill="#FF6B9D"/>
+  <path d="M35 55 Q40 60 45 55" stroke="#1A1A2E" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

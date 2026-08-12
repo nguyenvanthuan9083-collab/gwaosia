@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="foxBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A4D"/>
+      <stop offset="100%" stop-color="#FF6B1A"/>
+    </linearGradient>
+  </defs>
+  <!-- body -->
+  <ellipse cx="60" cy="78" rx="35" ry="28" fill="url(#foxBody)"/>
+  <!-- tail -->
+  <path d="M22 80 Q-2 70 4 50 Q12 60 26 70 Z" fill="url(#foxBody)"/>
+  <path d="M6 56 Q4 48 12 48 Q14 54 12 58 Z" fill="#FFF8E7"/>
+  <!-- head -->
+  <circle cx="60" cy="42" r="28" fill="url(#foxBody)"/>
+  <!-- face white -->
+  <ellipse cx="60" cy="50" rx="18" ry="16" fill="#FFF8E7"/>
+  <!-- ears -->
+  <path d="M38 22 L34 4 L50 18 Z" fill="url(#foxBody)"/>
+  <path d="M82 22 L86 4 L70 18 Z" fill="url(#foxBody)"/>
+  <path d="M40 18 L38 10 L46 18 Z" fill="#FF6B9D"/>
+  <path d="M80 18 L82 10 L74 18 Z" fill="#FF6B9D"/>
+  <!-- eyes -->
+  <ellipse cx="50" cy="40" rx="3" ry="4" fill="#1A1A2E"/>
+  <ellipse cx="70" cy="40" rx="3" ry="4" fill="#1A1A2E"/>
+  <circle cx="50.6" cy="38.5" r="1" fill="#FFF"/>
+  <circle cx="70.6" cy="38.5" r="1" fill="#FFF"/>
+  <!-- cheek -->
+  <circle cx="42" cy="50" r="3" fill="#FF6B9D" opacity="0.5"/>
+  <circle cx="78" cy="50" r="3" fill="#FF6B9D" opacity="0.5"/>
+  <!-- nose -->
+  <ellipse cx="60" cy="48" rx="3" ry="2.2" fill="#1A1A2E"/>
+  <!-- mouth -->
+  <path d="M60 52 Q56 56 52 54" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M60 52 Q64 56 68 54" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- paws -->
+  <ellipse cx="44" cy="100" rx="8" ry="5" fill="url(#foxBody)"/>
+  <ellipse cx="76" cy="100" rx="8" ry="5" fill="url(#foxBody)"/>
+</svg>

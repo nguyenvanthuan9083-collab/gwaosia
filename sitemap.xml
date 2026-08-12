@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://gwaosia.com/</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwaosia.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gwaosia.com/"/>
+    <image:image>
+      <image:loc>https://gwaosia.com/images/hero/home-hero.png</image:loc>
+      <image:title>G Waosia Studio — Digital &amp; Mobile Studio</image:title>
+      <image:caption>Cute cartoon animal team building mobile apps</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gwaosia.com/services.html</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwaosia.com/services.html"/>
+    <image:image>
+      <image:loc>https://gwaosia.com/images/hero/services-hero.png</image:loc>
+      <image:title>G Waosia Services — Apps, Games, Monetization</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gwaosia.com/contact.html</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwaosia.com/contact.html"/>
+    <image:image>
+      <image:loc>https://gwaosia.com/images/hero/contact-hero.png</image:loc>
+      <image:title>Contact G Waosia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gwaosia.com/privacy.html</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>quarterly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwaosia.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://gwaosia.com/terms.html</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>quarterly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gwaosia.com/terms.html"/>
+  </url>
+</urlset>

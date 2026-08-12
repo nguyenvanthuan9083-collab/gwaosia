@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="dogBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52E08A"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <!-- body -->
+  <ellipse cx="60" cy="82" rx="32" ry="26" fill="url(#dogBody)"/>
+  <!-- head -->
+  <circle cx="60" cy="48" r="28" fill="url(#dogBody)"/>
+  <!-- floppy ears -->
+  <ellipse cx="32" cy="44" rx="10" ry="18" fill="#10B981" transform="rotate(-15 32 44)"/>
+  <ellipse cx="88" cy="44" rx="10" ry="18" fill="#10B981" transform="rotate(15 88 44)"/>
+  <ellipse cx="32" cy="46" rx="6" ry="12" fill="#FFB3C7" transform="rotate(-15 32 46)"/>
+  <ellipse cx="88" cy="46" rx="6" ry="12" fill="#FFB3C7" transform="rotate(15 88 46)"/>
+  <!-- face white -->
+  <ellipse cx="60" cy="56" rx="14" ry="11" fill="#ECFDF5"/>
+  <!-- eyes -->
+  <circle cx="50" cy="44" r="3" fill="#1A1A2E"/>
+  <circle cx="70" cy="44" r="3" fill="#1A1A2E"/>
+  <circle cx="50.6" cy="43" r="1" fill="#FFF"/>
+  <circle cx="70.6" cy="43" r="1" fill="#FFF"/>
+  <!-- nose -->
+  <ellipse cx="60" cy="54" rx="2.6" ry="2" fill="#1A1A2E"/>
+  <!-- mouth -->
+  <path d="M60 58 Q56 62 53 60" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M60 58 Q64 62 67 60" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- tongue -->
+  <ellipse cx="60" cy="62" rx="3" ry="2" fill="#FF6B9D"/>
+  <!-- paws -->
+  <ellipse cx="44" cy="104" rx="7" ry="4" fill="url(#dogBody)"/>
+  <ellipse cx="76" cy="104" rx="7" ry="4" fill="url(#dogBody)"/>
+  <!-- tail -->
+  <path d="M88 78 Q100 70 96 60" stroke="#10B981" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>

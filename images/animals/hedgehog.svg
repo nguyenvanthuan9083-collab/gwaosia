@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="hedgeBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A16207"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <!-- body (spiky) -->
+  <path d="M30 80 Q30 50 60 50 Q90 50 90 80 Q90 96 60 100 Q30 96 30 80 Z" fill="url(#hedgeBody)"/>
+  <!-- spikes pattern -->
+  <path d="M36 70 L34 64 M44 64 L42 58 M52 60 L52 54 M62 58 L62 52 M72 60 L72 54 M82 64 L84 58 M88 70 L92 66" stroke="#FCD34D" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M38 80 L36 74 M48 76 L46 70 M58 74 L58 68 M68 74 L68 68 M78 76 L80 70 M88 80 L90 76" stroke="#FCD34D" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- face area (cream) -->
+  <ellipse cx="60" cy="78" rx="22" ry="16" fill="#FFF8E7"/>
+  <!-- eyes -->
+  <circle cx="50" cy="74" r="2.6" fill="#1A1A2E"/>
+  <circle cx="70" cy="74" r="2.6" fill="#1A1A2E"/>
+  <circle cx="50.6" cy="73.2" r="0.8" fill="#FFF"/>
+  <circle cx="70.6" cy="73.2" r="0.8" fill="#FFF"/>
+  <!-- nose -->
+  <ellipse cx="60" cy="80" rx="2.5" ry="2" fill="#1A1A2E"/>
+  <!-- mouth -->
+  <path d="M60 84 Q56 87 53 85" stroke="#1A1A2E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M60 84 Q64 87 67 85" stroke="#1A1A2E" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- cheek -->
+  <circle cx="44" cy="80" r="2.5" fill="#FF6B9D" opacity="0.5"/>
+  <circle cx="76" cy="80" r="2.5" fill="#FF6B9D" opacity="0.5"/>
+  <!-- feet -->
+  <ellipse cx="48" cy="100" rx="5" ry="3" fill="#78350F"/>
+  <ellipse cx="72" cy="100" rx="5" ry="3" fill="#78350F"/>
+</svg>

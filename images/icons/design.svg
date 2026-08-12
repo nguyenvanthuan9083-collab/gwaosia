@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="designGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B9D"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <!-- palette -->
+  <path d="M32 8 Q12 8 12 28 Q12 48 28 48 Q32 48 32 44 Q32 38 38 38 L48 38 Q56 38 56 28 Q56 8 32 8 Z" fill="url(#designGrad)"/>
+  <!-- color dots -->
+  <circle cx="22" cy="22" r="3.5" fill="#FBBF24"/>
+  <circle cx="34" cy="18" r="3.5" fill="#52E08A"/>
+  <circle cx="46" cy="22" r="3.5" fill="#FFFFFF"/>
+  <circle cx="20" cy="34" r="3.5" fill="#FF6B9D"/>
+  <circle cx="32" cy="32" r="3.5" fill="#00C8FF"/>
+  <!-- brush -->
+  <rect x="42" y="40" width="14" height="3" rx="1" fill="#1A1A2E" transform="rotate(-30 42 40)"/>
+  <rect x="36" y="44" width="8" height="6" rx="1" fill="#0066B1" transform="rotate(-30 36 44)"/>
+</svg>

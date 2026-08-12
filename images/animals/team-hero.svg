@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="xMidYMid slice" aria-label="G Waosia studio scene with cute animals">
+  <defs>
+    <linearGradient id="bgSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="bgBlob1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066B1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00C8FF" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="bgBlob2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B9D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFA94D" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066B1"/>
+      <stop offset="100%" stop-color="#00C8FF"/>
+    </linearGradient>
+  </defs>
+  <!-- background -->
+  <rect width="800" height="600" fill="url(#bgSky)"/>
+  <!-- soft floating blobs -->
+  <circle cx="120" cy="120" r="180" fill="url(#bgBlob1)"/>
+  <circle cx="680" cy="500" r="200" fill="url(#bgBlob2)"/>
+  <circle cx="700" cy="100" r="120" fill="url(#bgBlob1)"/>
+  <!-- decorative dots -->
+  <g fill="#0066B1" opacity="0.4">
+    <circle cx="60" cy="300" r="3"/>
+    <circle cx="100" cy="420" r="2"/>
+    <circle cx="40" cy="500" r="2.5"/>
+    <circle cx="160" cy="540" r="3"/>
+    <circle cx="730" cy="240" r="2.5"/>
+    <circle cx="760" cy="320" r="2"/>
+    <circle cx="690" cy="380" r="3"/>
+  </g>
+  <g fill="#FF6B9D" opacity="0.4">
+    <circle cx="80" cy="200" r="2"/>
+    <circle cx="200" cy="80" r="2.5"/>
+    <circle cx="640" cy="60" r="3"/>
+    <circle cx="600" cy="540" r="2.5"/>
+  </g>
+  <!-- geometric grid lines (subtle BMW style) -->
+  <g stroke="#0066B1" stroke-width="1" opacity="0.08">
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="600"/>
+    <line x1="600" y1="0" x2="600" y2="600"/>
+  </g>
+
+  <!-- center phone (the studio's app showcase) -->
+  <g transform="translate(320,140)">
+    <rect x="0" y="0" width="160" height="280" rx="22" fill="#1A1A2E"/>
+    <rect x="6" y="6" width="148" height="268" rx="18" fill="url(#phoneGrad)"/>
+    <rect x="14" y="18" width="132" height="244" rx="12" fill="#FFFFFF"/>
+    <!-- status bar -->
+    <text x="22" y="32" font-family="Inter,Arial" font-size="8" font-weight="700" fill="#1A1A2E">9:41</text>
+    <circle cx="138" cy="28" r="2" fill="#10B981"/>
+    <!-- app grid -->
+    <g>
+      <rect x="22" y="44" width="28" height="28" rx="6" fill="#FF6B9D"/>
+      <rect x="58" y="44" width="28" height="28" rx="6" fill="#FFA94D"/>
+      <rect x="94" y="44" width="28" height="28" rx="6" fill="#52E08A"/>
+      <rect x="130" y="44" width="14" height="28" rx="6" fill="#A78BVA"/>
+      <rect x="22" y="80" width="28" height="28" rx="6" fill="#A78BFA"/>
+      <rect x="58" y="80" width="28" height="28" rx="6" fill="#FBBF24"/>
+      <rect x="94" y="80" width="28" height="28" rx="6" fill="#00C8FF"/>
+      <rect x="130" y="80" width="14" height="28" rx="6" fill="#10B981"/>
+    </g>
+    <!-- featured card -->
+    <rect x="22" y="118" width="122" height="60" rx="8" fill="#FFF1F2"/>
+    <circle cx="42" cy="148" r="14" fill="#FF6B9D"/>
+    <rect x="62" y="134" width="70" height="6" rx="2" fill="#1A1A2E"/>
+    <rect x="62" y="146" width="50" height="4" rx="2" fill="#9CA3AF"/>
+    <rect x="62" y="156" width="60" height="4" rx="2" fill="#9CA3AF"/>
+    <!-- chart card -->
+    <rect x="22" y="186" width="58" height="60" rx="8" fill="#ECFDF5"/>
+    <rect x="30" y="226" width="6" height="14" rx="1" fill="#10B981"/>
+    <rect x="40" y="218" width="6" height="22" rx="1" fill="#10B981"/>
+    <rect x="50" y="210" width="6" height="30" rx="1" fill="#10B981"/>
+    <rect x="60" y="220" width="6" height="20" rx="1" fill="#10B981"/>
+    <rect x="86" y="186" width="58" height="60" rx="8" fill="#FEF3C7"/>
+    <text x="115" y="208" font-family="Inter,Arial" font-size="14" font-weight="800" fill="#F59E0B" text-anchor="middle">★</text>
+    <text x="115" y="226" font-family="Inter,Arial" font-size="7" font-weight="700" fill="#92400E" text-anchor="middle">PREMIUM</text>
+    <!-- home indicator -->
+    <rect x="64" y="262" width="32" height="3" rx="1.5" fill="#1A1A2E"/>
+  </g>
+
+  <!-- LEFT ANIMAL: Fox (cool developer) -->
+  <g transform="translate(80,260)">
+    <ellipse cx="60" cy="78" rx="35" ry="28" fill="#FF8A4D"/>
+    <path d="M22 80 Q-2 70 4 50 Q12 60 26 70 Z" fill="#FF8A4D"/>
+    <path d="M6 56 Q4 48 12 48 Q14 54 12 58 Z" fill="#FFF8E7"/>
+    <circle cx="60" cy="42" r="28" fill="#FF8A4D"/>
+    <ellipse cx="60" cy="50" rx="18" ry="16" fill="#FFF8E7"/>
+    <path d="M38 22 L34 4 L50 18 Z" fill="#FF8A4D"/>
+    <path d="M82 22 L86 4 L70 18 Z" fill="#FF8A4D"/>
+    <path d="M40 18 L38 10 L46 18 Z" fill="#FF6B9D"/>
+    <path d="M80 18 L82 10 L74 18 Z" fill="#FF6B9D"/>
+    <ellipse cx="50" cy="40" rx="3" ry="4" fill="#1A1A2E"/>
+    <ellipse cx="70" cy="40" rx="3" ry="4" fill="#1A1A2E"/>
+    <circle cx="50.6" cy="38.5" r="1" fill="#FFF"/>
+    <circle cx="70.6" cy="38.5" r="1" fill="#FFF"/>
+    <ellipse cx="60" cy="48" rx="3" ry="2.2" fill="#1A1A2E"/>
+    <path d="M60 52 Q56 56 52 54" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M60 52 Q64 56 68 54" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="44" cy="100" rx="8" ry="5" fill="#FF8A4D"/>
+    <ellipse cx="76" cy="100" rx="8" ry="5" fill="#FF8A4D"/>
+    <!-- laptop -->
+    <rect x="20" y="78" width="80" height="40" rx="3" fill="#1A1A2E"/>
+    <rect x="24" y="82" width="72" height="32" rx="2" fill="#00C8FF"/>
+    <line x1="14" y1="120" x2="106" y2="120" stroke="#1A1A2E" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- RIGHT ANIMAL: Bear (creative designer) -->
+  <g transform="translate(580,250)">
+    <ellipse cx="60" cy="82" rx="32" ry="26" fill="#A78BFA"/>
+    <ellipse cx="60" cy="88" rx="20" ry="14" fill="#C4B5FD"/>
+    <circle cx="60" cy="48" r="28" fill="#A78BFA"/>
+    <ellipse cx="60" cy="56" rx="14" ry="10" fill="#F5F0FF"/>
+    <circle cx="34" cy="24" r="9" fill="#A78BFA"/>
+    <circle cx="86" cy="24" r="9" fill="#A78BFA"/>
+    <circle cx="34" cy="24" r="5" fill="#FF6B9D"/>
+    <circle cx="86" cy="24" r="5" fill="#FF6B9D"/>
+    <circle cx="48" cy="44" r="3.2" fill="#1A1A2E"/>
+    <circle cx="72" cy="44" r="3.2" fill="#1A1A2E"/>
+    <circle cx="48.6" cy="43" r="1" fill="#FFF"/>
+    <circle cx="72.6" cy="43" r="1" fill="#FFF"/>
+    <ellipse cx="60" cy="54" rx="2.5" ry="1.8" fill="#1A1A2E"/>
+    <path d="M60 58 Q56 62 53 60" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <path d="M60 58 Q64 62 67 60" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="36" cy="80" rx="6" ry="14" fill="#A78BFA" transform="rotate(-15 36 80)"/>
+    <ellipse cx="84" cy="80" rx="6" ry="14" fill="#A78BFA" transform="rotate(15 84 80)"/>
+    <ellipse cx="40" cy="104" rx="7" ry="4" fill="#A78BFA"/>
+    <ellipse cx="80" cy="104" rx="7" ry="4" fill="#A78BFA"/>
+    <!-- paint brush -->
+    <g transform="translate(90,30) rotate(30)">
+      <rect x="0" y="0" width="6" height="40" fill="#1A1A2E"/>
+      <rect x="-1" y="38" width="8" height="10" fill="#FF6B9D"/>
+      <path d="M-1 48 L-2 56 L7 56 L8 48 Z" fill="#FFA94D"/>
+    </g>
+  </g>
+
+  <!-- bottom small animals: rabbit, dog, panda -->
+  <g transform="translate(140,460)">
+    <ellipse cx="40" cy="60" rx="22" ry="18" fill="#FFFFFF"/>
+    <ellipse cx="40" cy="60" rx="18" ry="14" fill="#F0E6FF"/>
+    <circle cx="40" cy="40" r="20" fill="#FFFFFF"/>
+    <ellipse cx="32" cy="14" rx="4" ry="14" fill="#FFFFFF"/>
+    <ellipse cx="48" cy="14" rx="4" ry="14" fill="#FFFFFF"/>
+    <ellipse cx="32" cy="16" rx="2" ry="10" fill="#FFB3C7"/>
+    <ellipse cx="48" cy="16" rx="2" ry="10" fill="#FFB3C7"/>
+    <ellipse cx="33" cy="40" rx="2.5" ry="3" fill="#1A1A2E"/>
+    <ellipse cx="47" cy="40" rx="2.5" ry="3" fill="#1A1A2E"/>
+    <path d="M40 44 L37 47 L43 47 Z" fill="#FF6B9D"/>
+    <rect x="38" y="50" width="2" height="3" fill="#FFF" stroke="#1A1A2E" stroke-width="0.4"/>
+    <rect x="40" y="50" width="2" height="3" fill="#FFF" stroke="#1A1A2E" stroke-width="0.4"/>
+    <ellipse cx="32" cy="74" rx="5" ry="3" fill="#FFFFFF"/>
+    <ellipse cx="48" cy="74" rx="5" ry="3" fill="#FFFFFF"/>
+  </g>
+
+  <g transform="translate(330,490)">
+    <ellipse cx="40" cy="60" rx="22" ry="18" fill="#52E08A"/>
+    <circle cx="40" cy="40" r="20" fill="#52E08A"/>
+    <ellipse cx="22" cy="38" rx="6" ry="12" fill="#10B981" transform="rotate(-15 22 38)"/>
+    <ellipse cx="58" cy="38" rx="6" ry="12" fill="#10B981" transform="rotate(15 58 38)"/>
+    <ellipse cx="22" cy="40" rx="3" ry="8" fill="#FFB3C7" transform="rotate(-15 22 40)"/>
+    <ellipse cx="58" cy="40" rx="3" ry="8" fill="#FFB3C7" transform="rotate(15 58 40)"/>
+    <ellipse cx="40" cy="44" rx="10" ry="8" fill="#ECFDF5"/>
+    <circle cx="33" cy="38" r="2.2" fill="#1A1A2E"/>
+    <circle cx="47" cy="38" r="2.2" fill="#1A1A2E"/>
+    <ellipse cx="40" cy="44" rx="2" ry="1.5" fill="#1A1A2E"/>
+    <ellipse cx="40" cy="50" rx="2" ry="1.5" fill="#FF6B9D"/>
+    <ellipse cx="32" cy="74" rx="5" ry="3" fill="#10B981"/>
+    <ellipse cx="48" cy="74" rx="5" ry="3" fill="#10B981"/>
+  </g>
+
+  <g transform="translate(520,470)">
+    <ellipse cx="40" cy="60" rx="22" ry="18" fill="#FFFFFF"/>
+    <ellipse cx="40" cy="60" rx="14" ry="12" fill="#F0F0F0"/>
+    <circle cx="40" cy="40" r="20" fill="#FFFFFF"/>
+    <circle cx="26" cy="22" r="6" fill="#1A1A2E"/>
+    <circle cx="54" cy="22" r="6" fill="#1A1A2E"/>
+    <ellipse cx="32" cy="40" rx="5" ry="6" fill="#1A1A2E" transform="rotate(-15 32 40)"/>
+    <ellipse cx="48" cy="40" rx="5" ry="6" fill="#1A1A2E" transform="rotate(15 48 40)"/>
+    <circle cx="32" cy="40" r="1.5" fill="#FFF"/>
+    <circle cx="48" cy="40" r="1.5" fill="#FFF"/>
+    <ellipse cx="40" cy="46" rx="2" ry="1.5" fill="#1A1A2E"/>
+    <ellipse cx="26" cy="74" rx="6" ry="3" fill="#1A1A2E"/>
+    <ellipse cx="54" cy="74" rx="6" ry="3" fill="#1A1A2E"/>
+  </g>
+
+  <!-- floating UI bubbles around phone -->
+  <g>
+    <circle cx="280" cy="160" r="22" fill="#FFFFFF" stroke="#0066B1" stroke-width="2"/>
+    <text x="280" y="167" font-family="Inter,Arial" font-size="20" font-weight="800" fill="#0066B1" text-anchor="middle">$</text>
+    <circle cx="520" cy="180" r="18" fill="#FF6B9D"/>
+    <text x="520" y="186" font-family="Inter,Arial" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">★</text>
+    <circle cx="540" cy="380" r="20" fill="#FBBF24"/>
+    <path d="M540 372 L542 380 L548 380 L543 384 L545 392 L540 388 L535 392 L537 384 L532 380 L538 380 Z" fill="#FFFFFF"/>
+    <circle cx="260" cy="380" r="20" fill="#52E08A"/>
+    <path d="M252 380 L258 386 L270 374" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- title text (overlaid by HTML) -->
+</svg>

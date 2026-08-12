@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="owlBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <!-- body -->
+  <ellipse cx="60" cy="76" rx="34" ry="32" fill="url(#owlBody)"/>
+  <!-- belly -->
+  <ellipse cx="60" cy="84" rx="22" ry="22" fill="#FEF3C7"/>
+  <!-- chest pattern -->
+  <path d="M44 76 Q50 80 56 76" stroke="#F59E0B" stroke-width="1.5" fill="none"/>
+  <path d="M64 76 Q70 80 76 76" stroke="#F59E0B" stroke-width="1.5" fill="none"/>
+  <path d="M44 84 Q50 88 56 84" stroke="#F59E0B" stroke-width="1.5" fill="none"/>
+  <path d="M64 84 Q70 88 76 84" stroke="#F59E0B" stroke-width="1.5" fill="none"/>
+  <!-- head -->
+  <circle cx="60" cy="44" r="32" fill="url(#owlBody)"/>
+  <!-- ear tufts -->
+  <path d="M32 22 L36 12 L42 22 Z" fill="url(#owlBody)"/>
+  <path d="M88 22 L84 12 L78 22 Z" fill="url(#owlBody)"/>
+  <!-- eye discs -->
+  <circle cx="46" cy="42" r="13" fill="#FFF"/>
+  <circle cx="74" cy="42" r="13" fill="#FFF"/>
+  <!-- pupils -->
+  <circle cx="46" cy="42" r="6" fill="#1A1A2E"/>
+  <circle cx="74" cy="42" r="6" fill="#1A1A2E"/>
+  <circle cx="47.4" cy="40.4" r="1.8" fill="#FFF"/>
+  <circle cx="75.4" cy="40.4" r="1.8" fill="#FFF"/>
+  <!-- beak -->
+  <path d="M60 50 L56 58 L64 58 Z" fill="#F97316"/>
+  <!-- wings -->
+  <ellipse cx="28" cy="78" rx="8" ry="18" fill="#D97706" transform="rotate(-10 28 78)"/>
+  <ellipse cx="92" cy="78" rx="8" ry="18" fill="#D97706" transform="rotate(10 92 78)"/>
+  <!-- feet -->
+  <path d="M44 104 L40 110 M44 104 L44 110 M44 104 L48 110" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+  <path d="M76 104 L72 110 M76 104 L76 110 M76 104 L80 110" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+</svg>

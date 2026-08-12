@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- play store mark -->
+  <path d="M16 8 L48 28 L16 48 Z" fill="url(#pg)"/>
+  <defs>
+    <linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#52E08A"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#FF6B9D"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 8 L48 28 L40 32 L24 24 Z" fill="#FFFFFF" opacity="0.5"/>
+  <path d="M16 48 L48 28 L40 32 L24 40 Z" fill="#1A1A2E" opacity="0.2"/>
+</svg>

@@ -1,0 +1,38 @@
+/* TEAM */
+Site:    G Waosia
+URL:     https://gwaosia.com
+Contact: nguyenvanthuan9083@icloud.com
+Twitter: @gwaosia
+Location: Worldwide — serving 60+ countries
+Language: English
+
+/* SITE */
+Last update: 2026-08-12
+Standards: HTML5, CSS3, ES2020, SVG, Open Graph, schema.org
+Components: SEO-first static site, no JS framework runtime
+Components: WCAG 2.2 AA accessibility, prefers-reduced-motion respected
+License:  All rights reserved
+
+/* SECTIONS */
+Home:       /index.html
+Services:   /services.html
+Contact:    /contact.html
+Privacy:    /privacy.html
+Terms:      /terms.html
+
+/* ANIMALS */
+Fox:    Lead Developer
+Bear:   Creative Director
+Cat:    Game Designer
+Rabbit: QA Lead
+Owl:    Data Analyst
+Dog:    Community Manager
+Panda:  Security & Privacy
+Penguin: Release Engineer
+
+/* TECH */
+Editor:       Mavis (MiniMax Code)
+Stack:        HTML5 + CSS3 + Vanilla JS + SVG
+Hosting:      GitHub Pages
+HTTPS:        Forced
+Domain:       gwaosia.com

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" width="280" height="80" aria-label="G Waosia">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066B1"/>
+      <stop offset="100%" stop-color="#00C8FF"/>
+    </linearGradient>
+    <linearGradient id="logoAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B9D"/>
+      <stop offset="100%" stop-color="#FFA94D"/>
+    </linearGradient>
+  </defs>
+  <!-- Cute fox/cat mascot head in circle -->
+  <g transform="translate(10,10)">
+    <circle cx="30" cy="30" r="28" fill="url(#logoGrad)"/>
+    <!-- ears -->
+    <path d="M12 18 L20 4 L24 18 Z" fill="url(#logoGrad)"/>
+    <path d="M48 18 L40 4 L36 18 Z" fill="url(#logoGrad)"/>
+    <path d="M14 16 L20 8 L22 16 Z" fill="#FFA94D"/>
+    <path d="M46 16 L40 8 L38 16 Z" fill="#FFA94D"/>
+    <!-- face -->
+    <ellipse cx="30" cy="34" rx="22" ry="20" fill="#FFF8E7"/>
+    <!-- eyes -->
+    <circle cx="22" cy="30" r="3.2" fill="#1A1A2E"/>
+    <circle cx="38" cy="30" r="3.2" fill="#1A1A2E"/>
+    <circle cx="22.8" cy="29" r="1" fill="#FFF"/>
+    <circle cx="38.8" cy="29" r="1" fill="#FFF"/>
+    <!-- cheek blush -->
+    <circle cx="16" cy="36" r="3" fill="#FF6B9D" opacity="0.6"/>
+    <circle cx="44" cy="36" r="3" fill="#FF6B9D" opacity="0.6"/>
+    <!-- nose -->
+    <path d="M30 36 L27 39 L33 39 Z" fill="#FF6B9D"/>
+    <!-- smile -->
+    <path d="M27 41 Q30 44 33 41" stroke="#1A1A2E" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Wordmark -->
+  <g transform="translate(80,0)">
+    <text x="0" y="38" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="800" fill="url(#logoGrad)" letter-spacing="-0.5">G</text>
+    <text x="20" y="38" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="800" fill="#1A1A2E" letter-spacing="-0.5">Waosia</text>
+    <text x="0" y="58" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="600" fill="#6B7280" letter-spacing="2.5">DIGITAL · MOBILE · STUDIO</text>
+    <line x1="0" y1="62" x2="50" y2="62" stroke="url(#logoAccent)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

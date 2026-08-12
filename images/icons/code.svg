@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="codeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00C8FF"/>
+      <stop offset="100%" stop-color="#0066B1"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="10" width="52" height="44" rx="4" fill="url(#codeGrad)"/>
+  <rect x="6" y="10" width="52" height="10" fill="#1A1A2E" opacity="0.3" rx="4"/>
+  <circle cx="12" cy="15" r="1.5" fill="#FF6B9D"/>
+  <circle cx="18" cy="15" r="1.5" fill="#FBBF24"/>
+  <circle cx="24" cy="15" r="1.5" fill="#52E08A"/>
+  <!-- code lines -->
+  <line x1="14" y1="28" x2="22" y2="28" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="28" x2="40" y2="28" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18" y1="36" x2="30" y2="36" stroke="#52E08A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="34" y1="36" x2="48" y2="36" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="14" y1="44" x2="20" y2="44" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="44" x2="38" y2="44" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

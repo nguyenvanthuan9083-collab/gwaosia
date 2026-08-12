@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="rabbitBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0E6FF"/>
+    </linearGradient>
+  </defs>
+  <!-- body -->
+  <ellipse cx="60" cy="82" rx="30" ry="24" fill="url(#rabbitBody)"/>
+  <!-- head -->
+  <circle cx="60" cy="50" r="26" fill="url(#rabbitBody)"/>
+  <!-- long ears -->
+  <ellipse cx="46" cy="20" rx="6" ry="18" fill="url(#rabbitBody)"/>
+  <ellipse cx="74" cy="20" rx="6" ry="18" fill="url(#rabbitBody)"/>
+  <ellipse cx="46" cy="22" rx="3" ry="12" fill="#FFB3C7"/>
+  <ellipse cx="74" cy="22" rx="3" ry="12" fill="#FFB3C7"/>
+  <!-- eyes -->
+  <ellipse cx="50" cy="50" rx="3.2" ry="4.2" fill="#1A1A2E"/>
+  <ellipse cx="70" cy="50" rx="3.2" ry="4.2" fill="#1A1A2E"/>
+  <circle cx="50.6" cy="48.5" r="1.2" fill="#FFF"/>
+  <circle cx="70.6" cy="48.5" r="1.2" fill="#FFF"/>
+  <!-- cheek -->
+  <circle cx="40" cy="58" r="3" fill="#FF6B9D" opacity="0.4"/>
+  <circle cx="80" cy="58" r="3" fill="#FF6B9D" opacity="0.4"/>
+  <!-- nose -->
+  <path d="M60 56 L57 59 L63 59 Z" fill="#FF6B9D"/>
+  <!-- teeth -->
+  <rect x="57" y="62" width="2.5" height="4" fill="#FFF" stroke="#1A1A2E" stroke-width="0.5"/>
+  <rect x="60.5" y="62" width="2.5" height="4" fill="#FFF" stroke="#1A1A2E" stroke-width="0.5"/>
+  <!-- paws -->
+  <ellipse cx="46" cy="102" rx="7" ry="4" fill="url(#rabbitBody)"/>
+  <ellipse cx="74" cy="102" rx="7" ry="4" fill="url(#rabbitBody)"/>
+</svg>

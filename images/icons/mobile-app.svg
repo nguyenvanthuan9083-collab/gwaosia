@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="mobGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066B1"/>
+      <stop offset="100%" stop-color="#00C8FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="6" width="32" height="52" rx="6" fill="url(#mobGrad)"/>
+  <rect x="20" y="14" width="24" height="34" rx="2" fill="#FFFFFF"/>
+  <circle cx="32" cy="53" r="2" fill="#FFFFFF"/>
+  <line x1="28" y1="10" x2="36" y2="10" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- app icons on screen -->
+  <rect x="22" y="18" width="6" height="6" rx="1" fill="#FF6B9D"/>
+  <rect x="30" y="18" width="6" height="6" rx="1" fill="#FFA94D"/>
+  <rect x="38" y="18" width="4" height="6" rx="1" fill="#52E08A"/>
+  <rect x="22" y="26" width="6" height="6" rx="1" fill="#A78BFA"/>
+  <rect x="30" y="26" width="6" height="6" rx="1" fill="#FBBF24"/>
+  <rect x="38" y="26" width="4" height="6" rx="1" fill="#00C8FF"/>
+  <rect x="22" y="34" width="6" height="6" rx="1" fill="#10B981"/>
+  <rect x="30" y="34" width="6" height="6" rx="1" fill="#EC4899"/>
+  <rect x="38" y="34" width="4" height="6" rx="1" fill="#8B5CF6"/>
+</svg>

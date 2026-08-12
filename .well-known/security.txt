@@ -1,0 +1,5 @@
+Contact: mailto:nguyenvanthuan9083@icloud.com
+Contact: https://gwaosia.com/contact.html
+Expires: 2027-08-12T23:59:59z
+Preferred-Languages: en
+Canonical: https://gwaosia.com/.well-known/security.txt

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="catBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9BB5FF"/>
+      <stop offset="100%" stop-color="#6B85E0"/>
+    </linearGradient>
+  </defs>
+  <!-- body -->
+  <ellipse cx="60" cy="80" rx="32" ry="26" fill="url(#catBody)"/>
+  <!-- head -->
+  <circle cx="60" cy="46" r="30" fill="url(#catBody)"/>
+  <!-- ears -->
+  <path d="M34 28 L30 4 L48 22 Z" fill="url(#catBody)"/>
+  <path d="M86 28 L90 4 L72 22 Z" fill="url(#catBody)"/>
+  <path d="M37 22 L36 12 L42 22 Z" fill="#FFB3C7"/>
+  <path d="M83 22 L84 12 L78 22 Z" fill="#FFB3C7"/>
+  <!-- eyes -->
+  <ellipse cx="48" cy="46" rx="4" ry="6" fill="#1A1A2E"/>
+  <ellipse cx="72" cy="46" rx="4" ry="6" fill="#1A1A2E"/>
+  <ellipse cx="48" cy="44" rx="1.4" ry="2" fill="#52E08A"/>
+  <ellipse cx="72" cy="44" rx="1.4" ry="2" fill="#52E08A"/>
+  <!-- cheek -->
+  <circle cx="38" cy="56" r="3" fill="#FF6B9D" opacity="0.5"/>
+  <circle cx="82" cy="56" r="3" fill="#FF6B9D" opacity="0.5"/>
+  <!-- nose -->
+  <path d="M60 54 L57 57 L63 57 Z" fill="#FF6B9D"/>
+  <!-- whiskers -->
+  <line x1="36" y1="58" x2="22" y2="56" stroke="#1A1A2E" stroke-width="0.8"/>
+  <line x1="36" y1="60" x2="22" y2="60" stroke="#1A1A2E" stroke-width="0.8"/>
+  <line x1="84" y1="58" x2="98" y2="56" stroke="#1A1A2E" stroke-width="0.8"/>
+  <line x1="84" y1="60" x2="98" y2="60" stroke="#1A1A2E" stroke-width="0.8"/>
+  <!-- mouth -->
+  <path d="M60 58 Q56 62 52 60" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M60 58 Q64 62 68 60" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- paws -->
+  <ellipse cx="46" cy="100" rx="7" ry="4" fill="url(#catBody)"/>
+  <ellipse cx="74" cy="100" rx="7" ry="4" fill="url(#catBody)"/>
+</svg>

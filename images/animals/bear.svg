@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bearBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <!-- body -->
+  <ellipse cx="60" cy="82" rx="32" ry="26" fill="url(#bearBody)"/>
+  <ellipse cx="60" cy="88" rx="20" ry="14" fill="#C4B5FD"/>
+  <!-- head -->
+  <circle cx="60" cy="48" r="28" fill="url(#bearBody)"/>
+  <!-- muzzle -->
+  <ellipse cx="60" cy="56" rx="14" ry="10" fill="#F5F0FF"/>
+  <!-- ears -->
+  <circle cx="34" cy="24" r="9" fill="url(#bearBody)"/>
+  <circle cx="86" cy="24" r="9" fill="url(#bearBody)"/>
+  <circle cx="34" cy="24" r="5" fill="#FF6B9D"/>
+  <circle cx="86" cy="24" r="5" fill="#FF6B9D"/>
+  <!-- eyes -->
+  <circle cx="48" cy="44" r="3.2" fill="#1A1A2E"/>
+  <circle cx="72" cy="44" r="3.2" fill="#1A1A2E"/>
+  <circle cx="48.6" cy="43" r="1" fill="#FFF"/>
+  <circle cx="72.6" cy="43" r="1" fill="#FFF"/>
+  <!-- nose -->
+  <ellipse cx="60" cy="54" rx="2.5" ry="1.8" fill="#1A1A2E"/>
+  <!-- mouth -->
+  <path d="M60 58 Q56 62 53 60" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M60 58 Q64 62 67 60" stroke="#1A1A2E" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- arms -->
+  <ellipse cx="36" cy="80" rx="6" ry="14" fill="url(#bearBody)" transform="rotate(-15 36 80)"/>
+  <ellipse cx="84" cy="80" rx="6" ry="14" fill="url(#bearBody)" transform="rotate(15 84 80)"/>
+  <!-- paws -->
+  <ellipse cx="40" cy="104" rx="7" ry="4" fill="url(#bearBody)"/>
+  <ellipse cx="80" cy="104" rx="7" ry="4" fill="url(#bearBody)"/>
+</svg>
